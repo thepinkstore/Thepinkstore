@@ -68,3 +68,26 @@ h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:8px}
 .contact .btn:hover{background:var(--ink)}
 .contact .btn.alt{background:transparent;color:var(--ink)}
 footer{text-align:center;padding:28px 20px 40px;color:var(--muted);font-size:.85rem}
+
+/* reviews */
+.reviews{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.review .stars{color:var(--hot);letter-spacing:2px;font-size:1.05rem}
+.review p{margin:8px 0 12px}
+.review .who{font-weight:700;font-size:.9rem}
+.review .who span{font-weight:400;color:var(--muted)}
+.review img{width:100%;border-radius:12px;margin-top:10px;display:block}
+.no-reviews{background:var(--surface);border:1px dashed var(--line);border-radius:18px;padding:22px;text-align:center;color:var(--muted)}
+.no-reviews a{color:var(--hot);font-weight:700}
+
+/* faq */
+.faq-section{background:var(--surface);border-block:1px solid var(--line)}
+.faq{max-width:720px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;padding:14px 32px 14px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.5rem;color:var(--hot);line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 16px;color:var(--muted);max-width:60ch}
+@media(max-width:480px){nav a{margin-left:12px;font-size:.85rem}header{gap:10px}}
